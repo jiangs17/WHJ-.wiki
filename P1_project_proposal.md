@@ -31,7 +31,7 @@ Autumn 2019
 
 ![Interactive map](images/StateCancerProfilesMap.jpg)
 Figure 1.  This interactive map shows the cancer incident rate for the US, it allows the user to freely add filters according to the needs. This is very useful to us as we can use the data as part of the examination. In our project, users will be able to see the information of the area where they want to see.(Source: State Cancer Profiles) [1]
-![Visualized map](images/Alcohol_Cancer.jpg)
+![Visualized map](images/AlcoholCancer.jpg)
 Figure 2. This is an interactive map that includes not only statistics for cancer rates in the US, and the rate of the risk factors but also includes other detailed breakdowns. In our project, we will add more in depth information about those risk factors and how to avoid them and prevent people from getting cancer. (Source: United States Cancer Statistics) [2]
 
 ## 5.0 Team Coordination
