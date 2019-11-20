@@ -21,7 +21,7 @@ Autumn 2019
 
 ## 2.0 Research questions
 what are the research questions that you tackle? Research questions are specific, tractable, and interesting.
-1. Does the cancer rate differ by age groups?
+1. Does the number of people with cancer differ by age groups?
 2.
 3.
 
