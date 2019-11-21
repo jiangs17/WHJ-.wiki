@@ -91,7 +91,7 @@ Use this optional element to acknowledge anyone who substantially helped you wit
 
 [8] SEER Cancer Statistics Review, 1975-2010 - Previous Version - SEER Cancer Statistics Review. (n.d.). Retrieved November 2, 2019, from https://seer.cancer.gov/archive/csr/1975_2010/index.html.
 
-[8] USCS Data Visualizations - CDC. (n.d.). Retrieved November 2, 2019, from https://gis.cdc.gov/Cancer/USCS/DataViz.html.
+[9] USCS Data Visualizations - CDC. (n.d.). Retrieved November 2, 2019, from https://gis.cdc.gov/Cancer/USCS/DataViz.html.
 
 ## Appendix 1: Data Dictionary
 In this appendix, it will describe the variables that make up our data sets, including: The name of the variable, a description of its meaning, the data type, and the measurement type. A table containing those elements is following:
