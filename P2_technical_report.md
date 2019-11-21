@@ -1,4 +1,4 @@
-# P2 Technical Report
+# P2 - Technical Report
 
 ## < Give information to protect people from cancer >
 **Project: No Cancer Live Longer (NCdoubleL)** \
@@ -11,18 +11,18 @@ Autumn 2019
 
 ## 1.0 Introduction
 
-**1.1) Problem Situation** -
+**1.1) Problem Situation** - The general problem situation is that more people are getting cancers at the same age compare to those people in the past. Direct stakeholders are the people with the cancer and indirect stakeholders are those people without cancers. The key fact in this problem is that although there have been countless developments in medical fields, the number of people suffering from the cancers are growing. Unfortunately, there are no policies that can stop people from having cancers because restricting people’s lifestyles such as eating behaviors are not ethnically right in these days. According to our research, there are many different efforts to fix this problem, but none of that information are attracting people until they see the symptoms of the cancer. Therefore, we decided to give really basic but core information to people in order to prevent them from getting cancer on the first hand. Reason we are so motivated in this project is because we do not want to see people losing their beloved family or friends from the cancer.
 
-**1.2) What is the problem?** -
+**1.2) What is the problem?** - The problem is that regardless of the age group, more people suffer from the cancers. There are humongous gaps in the efficiency of the medical fields between 1990s and these days. This means that medical field has been improved a lot over the time. However, more people are suffering from the cancer on these days.
 
-**1.3) What does it matter?** -
+**1.3) What does it matter?** - It has been proved that life expectancy in these days have been extended compare to that of the past. However, live longer is not always better when one has to live longer life with damaged and painful body condition. Unfortunately, more people are having cancers recently, and the way to overcome the cancer is through tons of painful medications that destroys one’s body. Therefore, everyone including those without cancers still need to be aware of such a horrible disease.
 
 **1.4) How it will be addressed?** - We will address the problems using data sets, we will use functions from dplyr to reorganize the data into our desired format. Our project targets all the people within United States, and finally, bar chart, ggplot map, and pie chart will be used for the users to visualize our information.
 
 ## 2.0 Research questions
 1. Does the number of people diagnosed with cancer differ by age groups?
 2. What is the overview of the cancer case in the United States?
-3. What are the common cancers in each State?
+3. What are the common cancers in each state?
 
 ## 3.0 The data set(s)
 
@@ -36,6 +36,8 @@ Lastly, the strength of this dataset is that the stakeholders for our dataset ar
 * **Info Visualization 1:** I used bar plot for visualizing the data set 1. When the user chooses different age groups, the bar plots will show the number of people with cancer vs years for the chosen age group. I used this information visualization to show that different age groups have different number of cancers in 1990 to 2017. This information visualization answer the first research question by showing that there is a difference between age groups and number of cancer. For each specific age group, it also show trends for the number of people with cancer.
 
 * **Info Visualization 2：** In my visualization map, i decided to use USA map. Because i wanted to show the overview of the data with the visualized map, i had to make the USA map with the states on it. Then, i added the colors and the name of the state into my map, so when users first look at my map and they can easily recognize or observe what is going on with the data. Additionally, i add the side-panel that users can choose to see the specific type of cancer rate in USA.
+
+* **Info Visualization 3:** This part will provide information about the last info visualization, which is making a pie chart.
 
 
 ## 5.0 Technical description of Shiny application
@@ -65,7 +67,7 @@ Lastly, the strength of this dataset is that the stakeholders for our dataset ar
 
 [8] SEER Cancer Statistics Review, 1975-2010 - Previous Version - SEER Cancer Statistics Review. (n.d.). Retrieved November 2, 2019, from https://seer.cancer.gov/archive/csr/1975_2010/index.html.
 
-[9]Siegel, R. L., Miller, K. D., & Jemal, A. (2019, January 8). Cancer statistics, 2019. Retrieved November 20, 2019, from https://onlinelibrary.wiley.com/doi/full/10.3322/caac.21551.
+[9] Siegel, R. L., Miller, K. D., & Jemal, A. (2019, January 8). Cancer statistics, 2019. Retrieved November 20, 2019, from https://onlinelibrary.wiley.com/doi/full/10.3322/caac.21551.
 
 [10] USCS Data Visualizations - CDC. (n.d.). Retrieved November 2, 2019, from https://gis.cdc.gov/Cancer/USCS/DataViz.html.
 
@@ -102,7 +104,7 @@ In this appendix, it will describe the variables that make up our data sets, inc
 | URINARY BLADDER      | The number of cases of urinary bladder cancers in the state  | chr  | Nominal   |
 
 ## Appendix 2: Reflections
-Reflections are following:
+Reflections for each team member are following:
 1. **Ziqing Wang:** From this project, I learned how to search for data, how to wrangle it, and how to visualize those complexed data into plots or graphs. I found it satisfying because I can present complicated data sets in an accessible form as a website. By having different sections, users would quickly learn information about cancer in the United States. However, when I was making the shiny application, I found it very frustrating because I have not used it before and afraid to fail in this project. In the future, I would be less stressful when I am using something new and be open to try new things. The project helps me develop a better coder in R language and Shiny applications. Even though the coding parts are hard for me, office hours are beneficial for me. Moreover, I also developed myself to think in a broader perspective. I am now not only focusing on the questions and solutions on direct stakeholders but also indirect stakeholders. Also, I developed myself as a better innovator by using the existing data sets to explore new issues.
 2. **Victoria Jiang:** Our goal is to bring insights about cancer to the viewer so that people can be more aware of them. I was shocked with the research results about the amount of people with cancer, but at the same time, I also gained knowledge about cancer statistics. Personally, I think the processing of doing this project is both painful and satisfying. I was really upset when the code I wrote for hours didn’t run or got an error, the process of debugging is frustrating as well. But when the code finally worked and turned out exactly what I wanted I was really happy. The process of building shiny really forces me to think critically, I need to structure out the web with teammates and learn how to collaborate with others. Sometimes I have the visual of what I want the web to look like, but I’m unable to do it with my current ability, so I really hope to complete this in the future. At this point, I’m satisfied with what we have currently, although is tiring, I wish the final project can turn out better.
 3.**Sin Myung Han**: Our main topic throughout the project was to find “How can we help the society or individuals?”. While I was working on my project, I learned not only those coding techniques, but also the ways to overcome the hardships. Since I have never learned how to use R, creating a visualization maps were insanely hard. Therefore, i spent tons of time on finding codes and still couldn’t find the correct codes that I needed. I was really frustrated because i felt like I am going to get in big troubles. However, there were many sources that could help me. Such as going to tutoring sections, or the office hours. In fact, I could successfully answer the questions that I needed to. In the future, as a coder, I will make sure to always work as a group and communicate more not only within the group, but also with other people as well. Lastly, this project gave me a strength to fight against the hardships instead of just giving up. I believe this experience will definitely derive me to become a better coder.
