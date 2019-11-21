@@ -10,6 +10,9 @@ University of Washington\
 Autumn 2019
 
 ## 1.0 Introduction
+
+# Need  to modify to fulfill P2 requirement
+
 **1.1) Problem Situation** - Stakeholders are the people who get cancer, regardless of the type of cancer. The Annual incidence rate varies depending on the area and therefore, finding the factors that cause cancer is the key because there must be reasons for having a higher rate of incidence in certain areas. Such investigation is necessary with the consideration of the rapidly growing medical development has not been reached to the zero percent lethality from cancer. Therefore, it is important to give information that tells which type of factors cause a higher incidence rate in specific areas. There is no specific policy which regulates or force people to eat healthy or stop people from being exposed to the dangerous factors. However, in a moral sense, it is necessary to help people to have knowledge about those dangerous factors.
 
 **1.2) What is the problem?** - Cancer is a widespread disease that can possibly occur in people everywhere. Also, its symptoms are hardly notable until cancer grows big enough. Once it reaches the terminal cancer stage, the person may not survive.  Also, the cancers are being caused by the different factors depends on the area. In fact, we decided to investigate all the factors that can possibly cause cancer such as daily dietary, environment in order to give information about how to avoid and prevent cancer in individuals area.
@@ -21,7 +24,7 @@ Autumn 2019
 
 ## 2.0 Research questions
 what are the research questions that you tackle? Research questions are specific, tractable, and interesting.
-1. Does the number of people with cancer differ by age groups?
+1. Does the number of people diagnosed with cancer differ by age groups?
 2.
 3.
 
@@ -72,10 +75,63 @@ Key questions to answer:
 Use this optional element to acknowledge anyone who substantially helped you with your project.
 
 ## References
-Please include all references at the end of the your report.
+[1] Ambient and household air pollution and health. (2019, July 12). Retrieved November 2, 2019, from https://www.who.int/airpollution/data/en/.
+
+[2] Cancer Data and Statistics. (2019, July 9). Retrieved November 2, 2019, from https://www.cdc.gov/cancer/dcpc/data/index.htm.
+
+[3] Cancer of Any Site - Cancer Stat Facts. (n.d.). Retrieved November 2, 2019, from https://seer.cancer.gov/statfacts/html/all.html.
+
+[4] Comprehensive Cancer Information. (n.d.). Retrieved November 20, 2019, from https://www.cancer.gov/.
+
+[5] Number of people with cancer. (n.d.). Retrieved November 2, 2019, from https://ourworldindata.org/grapher/number-of-people-with-cancer?time=1990..2017.
+
+[6] Risk Factors for Cancer. (n.d.). Retrieved November 2, 2019, from https://www.cancer.gov/about-cancer/causes-prevention/risk.
+
+[7] Roser, M., & Ritchie, H. (2015, July 3). Cancer. Retrieved November 2, 2019, from https://ourworldindata.org/cancer.
+
+[8] SEER Cancer Statistics Review, 1975-2010 - Previous Version - SEER Cancer Statistics Review. (n.d.). Retrieved November 2, 2019, from https://seer.cancer.gov/archive/csr/1975_2010/index.html.
+
+[8] USCS Data Visualizations - CDC. (n.d.). Retrieved November 2, 2019, from https://gis.cdc.gov/Cancer/USCS/DataViz.html.
 
 ## Appendix 1: Data Dictionary
-In this appendix you should describe the variables that make up your data set, including: The name of the variable, a description of its meaning, the data type, and the measurement type. A suggestion format is a table such as this:
+In this appendix, it will describe the variables that make up our data sets, including: The name of the variable, a description of its meaning, the data type, and the measurement type. A table containing those elements is following:
+
+| Variable Name  | Description | Data Type     | Measurement Type   |
+| :---           |    :----:   |   :----:      |     :---         |
+| Entity         | full name of a country       | chr  | Nominal        |
+| Code      | code for a country    | chr  | Nominal   |
+| Under-5s (people) | The number of people who are under 5 years old have cancers.    | int  | Interval  |
+| 50-69 year olds (people) | The number of people who are 50 to 69 years old have cancers.   | num | Interval  |
+| 15-49 year olds (people) | The number of people who are 15 to 49 years old have cancers.   | num | Interval  |
+| 5-14 year olds (people) | The number of people who are 5 to 14 years old have cancers.   | num | Interval  |
+| 70+ year olds (people) | The number of people who are more than 70 years old have cancers.   | num | Interval  |
+| Under5| The number of people who are under 5 years old have cancers.    | int  | Interval  |
+| 50-69 | The number of people who are 50 to 69 years old have cancers.   | num | Interval  |
+| 15-49  | The number of people who are 15 to 49 years old have cancers.   | num | Interval  |
+| 5-14  | The number of people who are 5 to 14 years old have cancers.   | num | Interval  |
+| 70 | The number of people who are more than 70 years old have cancers.   | num | Interval  |
+| Year      | The year of the observation  | int  | Interval   |
+| X      | The row of the observation  | int  | Interval   |
+| state      | The name of the state  | chr  | Nominal   |
+| ALL CASES      | The number of all cases of cancers in the state | chr  | Nominal   |
+| FEMALE BREAST      | The number of cases of female breast cancers in the state | chr  | Nominal   |
+| UTERINE CERVIX      | The number of cases of uterine cervix cancers in the state | chr  | Nominal   |
+| COLON & RECTUM      | The number of cases of colon & rectum cancers in the state | chr  | Nominal   |
+| UTERINE CORPUS      | The number of cases of uterine corpus cancers in the state | chr  | Nominal   |
+| LEUKEMIA      | The number of cases of leukemia cancers in the state | chr  | Nominal   |
+| LUNG & BRONCHUS      | The number of cases of lung & bronchus cancers in the state  | chr  | Nominal   |
+| MELANOMA OF THE SKIN      | The number of cases of melanoma of the skin cancers in the state  | chr  | Nominal   |
+| NON_HODGKIN LYMPHOMA      | The number of cases of non hodgkin lymphoma cancers in the state  | chr  | Nominal   |
+| PROSTATE      | The number of cases of prostate cancers in the state  | chr  | Nominal   |
+| URINARY BLADDER      | The number of cases of urinary bladder cancers in the state  | chr  | Nominal   |
+
+
+
+
+
+
+
+
 
 ## Appendix 2: Reflections
 In this appendix each team member should write a personal reflection on the project
