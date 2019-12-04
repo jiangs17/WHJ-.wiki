@@ -1,8 +1,8 @@
 # P2 - Technical Report
 
-## < Give information to protect people from cancer >
+## < Provide US cancer information to people >
 **Project: No Cancer Live Longer (NCdoubleL)** \
-**Team member: Ziqing Wang, Sin Myung Han, Victoria Jiang**
+**Team member: Ziqing Wang, SinMyung Han, Victoria Jiang**
 
 Info-201: Technical Foundations of Informatics \
 The Information School\
@@ -21,8 +21,8 @@ Autumn 2019
 
 ## 2.0 Research questions
 1. Does the number of people diagnosed with cancer differ by age groups?
-2. What is the overview of the cancer case in the United States?
-3. What are the common cancers in each state?
+2. What are the statistics of the specific type of cancer in each state?
+
 
 ## 3.0 The data set(s)
 
@@ -36,8 +36,6 @@ Lastly, the strength of this dataset is that the stakeholders for our dataset ar
 * **Info Visualization 1:** I used bar plot for visualizing the data set 1. When the user chooses different age groups, the bar plots will show the number of people with cancer vs years for the chosen age group. I used this information visualization to show that different age groups have different number of cancers in 1990 to 2017. This information visualization answer the first research question by showing that there is a difference between age groups and number of cancer. For each specific age group, it also show trends for the number of people with cancer.
 
 * **Info Visualization 2：** In my visualization map, i decided to use USA map. Because i wanted to show the overview of the data with the visualized map, i had to make the USA map with the states on it. Then, i added the colors and the name of the state into my map, so when users first look at my map and they can easily recognize or observe what is going on with the data. Additionally, i add the side-panel that users can choose to see the specific type of cancer rate in USA.
-
-* **Info Visualization 3:** This part will provide information about the last info visualization, which is making a pie chart.
 
 
 ## 5.0 Technical description of Shiny application
@@ -91,17 +89,17 @@ In this appendix, it will describe the variables that make up our data sets, inc
 | Year      | The year of the observation  | int  | Interval   |
 | X      | The row of the observation  | int  | Interval   |
 | state      | The name of the state  | chr  | Nominal   |
-| ALL CASES      | The number of all cases of cancers in the state | chr  | Nominal   |
-| FEMALE BREAST      | The number of cases of female breast cancers in the state | chr  | Nominal   |
-| UTERINE CERVIX      | The number of cases of uterine cervix cancers in the state | chr  | Nominal   |
-| COLON & RECTUM      | The number of cases of colon & rectum cancers in the state | chr  | Nominal   |
-| UTERINE CORPUS      | The number of cases of uterine corpus cancers in the state | chr  | Nominal   |
+| ALL_CASES      | The number of all cases of cancers in the state | chr  | Nominal   |
+| FEMALE_BREAST      | The number of cases of female breast cancers in the state | chr  | Nominal   |
+| UTERINE_CERVIX      | The number of cases of uterine cervix cancers in the state | chr  | Nominal   |
+| COLON_and_RECTUM      | The number of cases of colon & rectum cancers in the state | chr  | Nominal   |
+| UTERINE_CORPUS      | The number of cases of uterine corpus cancers in the state | chr  | Nominal   |
 | LEUKEMIA      | The number of cases of leukemia cancers in the state | chr  | Nominal   |
-| LUNG & BRONCHUS      | The number of cases of lung & bronchus cancers in the state  | chr  | Nominal   |
-| MELANOMA OF THE SKIN      | The number of cases of melanoma of the skin cancers in the state  | chr  | Nominal   |
-| NON_HODGKIN LYMPHOMA      | The number of cases of non hodgkin lymphoma cancers in the state  | chr  | Nominal   |
+| LUNG_BRONCHUS      | The number of cases of lung & bronchus cancers in the state  | chr  | Nominal   |
+| MELANOMA_OF_THE_SKIN      | The number of cases of melanoma of the skin cancers in the state  | chr  | Nominal   |
+| NON_HODGKIN_LYMPHOMA      | The number of cases of non hodgkin lymphoma cancers in the state  | chr  | Nominal   |
 | PROSTATE      | The number of cases of prostate cancers in the state  | chr  | Nominal   |
-| URINARY BLADDER      | The number of cases of urinary bladder cancers in the state  | chr  | Nominal   |
+| URINARY_BLADDER      | The number of cases of urinary bladder cancers in the state  | chr  | Nominal   |
 
 ## Appendix 2: Reflections
 Reflections for each team member are following:
